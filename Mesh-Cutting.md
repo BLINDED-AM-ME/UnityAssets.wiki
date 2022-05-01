@@ -16,8 +16,6 @@ Tuple<Mesh, Mesh> pieces = MeshExtensions.Cut(mesh, blade);
 yield return mesh.CutCoroutine(blade, (pieces) => { });
 // or 
 yield return MeshExtensions.CutCoroutine(mesh, blade, (pieces) => { });
-
-}
 ```
 
 
