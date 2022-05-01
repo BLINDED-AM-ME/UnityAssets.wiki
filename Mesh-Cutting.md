@@ -12,7 +12,7 @@ Tuple<Mesh, Mesh> pieces = mesh.Cut(blade);
 // or
 Tuple<Mesh, Mesh> pieces = MeshExtensions.Cut(mesh, blade);
 
-// Coroutines won't will hold up everything
+// Coroutines won't hold up everything
 yield return mesh.CutCoroutine(blade, (pieces) => { });
 // or 
 yield return MeshExtensions.CutCoroutine(mesh, blade, (pieces) => { });
