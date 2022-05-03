@@ -11,4 +11,7 @@ public class Spline : PathMatricesComponent
 
 The segmentMesh is repeated along the Path forward facing.
 
-Click the Generate Mesh Button in the Inspector;
+1. Put the Spline Component on an Gameobject
+2. Make a path with its children
+3. Select the segmentMesh
+4. Click the Generate Mesh Button in the Inspector;
