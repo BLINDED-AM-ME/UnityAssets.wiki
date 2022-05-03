@@ -10,3 +10,5 @@ public class Spline : PathMatricesComponent
 ```
 
 The segmentMesh is repeated along the Path forward facing.
+
+Click the Generate Mesh Button in the Inspector;
