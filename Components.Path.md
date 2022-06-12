@@ -1,5 +1,5 @@
 I wanted to make a path with the Children of a GameObject.    
-Children Positions and Rotations are saved to a Path object    
+Children Positions and Rotations are saved to a Objects.Path    
 Note: All scales, parent and child should probably be 1.
 
 `
