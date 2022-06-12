@@ -1,6 +1,6 @@
-Scripts
-* Components
-* * [[MonoBehaviour2]]
-* * [[NotifyTransform]]
-* * [[Components.Path]]
+Scripts   
+ * Components
+ * * [[MonoBehaviour2]]
+ * * [[NotifyTransform]]
+ * * [[Path|Components.Path]]
 
