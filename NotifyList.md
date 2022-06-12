@@ -1,5 +1,5 @@
 I wanted a list with events for when items are added or removed
-I also made this [Serializable] for Unity (Saved to the Scene)
+I also made this [Serializable] for Unity (Saved to the Scene when in a component)
 
 ObservableCollection is confusing and sucks
 
