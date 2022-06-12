@@ -11,7 +11,9 @@ ObservableCollection is confusing and sucks
     public class NotifyList<T> : NotifyList, IList<T>, IList, INotifyCollectionChanged, ISerializationCallbackReceiver
     {
         public event ItemEventHandler<T> ItemAdded;
+
         public event ItemEventHandler<T> ItemRemoved;
+
         public event NotifyCollectionChangedEventHandler CollectionChanged;
 
 `
