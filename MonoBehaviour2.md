@@ -34,6 +34,7 @@ MonoBehaviour2 has overridable Methods for all the things MonoBehaviour has, plu
 		{
 			PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
 		}
+
 		/// <summary> Awake is called when the script instance is being loaded</summary>
 		protected virtual void Awake() { }
 		/// <summary> This function is called when the object becomes enabled and active.</summary>
