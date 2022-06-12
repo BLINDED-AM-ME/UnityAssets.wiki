@@ -1,4 +1,4 @@
-For a lot of things, I need a Path.    
+For a lot of things, I need a Path. I can add or get Vector3 or Matrix4X4.    
 This Object will Update every time a value is added, removed, or replaced.
 
 `
